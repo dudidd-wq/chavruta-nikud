@@ -3,15 +3,35 @@
   "format": "marks-only-v1",
   "encoding": "json.gz",
   "source": "Dicta Nakdan (free), overlaid onto original Chavruta source spelling (0 consonant diffs)",
-  "generated": "2026-12-22T02:05:07+02:00",
-  "total_series": 41,
-  "total_chunks": 1404,
-  "total_units": 109327,
-  "total_gz_bytes": 77683887,
+  "generated": "2026-12-22T23:14:58+02:00",
+  "total_series": 54,
+  "total_chunks": 1500,
+  "total_units": 115584,
+  "total_gz_bytes": 83355598,
   "series": {
+    "avodas-halevi": {
+      "chunks": 20,
+      "units": 979
+    },
+    "chana-ariel": {
+      "chunks": 21,
+      "units": 1270
+    },
     "derech-mitzvotecha": {
       "chunks": 6,
       "units": 474
+    },
+    "divrei-moshiach-5752b": {
+      "chunks": 7,
+      "units": 581
+    },
+    "etz-chaim": {
+      "chunks": 9,
+      "units": 340
+    },
+    "haggadah-shel-pesach": {
+      "chunks": 2,
+      "units": 117
     },
     "hayom-yom": {
       "chunks": 1,
@@ -57,9 +77,41 @@
       "chunks": 1,
       "units": 29
     },
+    "kehot-kuntreisim-adhaz": {
+      "chunks": 6,
+      "units": 556
+    },
+    "kehot-kuntreisim-haemtzai": {
+      "chunks": 2,
+      "units": 117
+    },
+    "kehot-kuntreisim-maharash": {
+      "chunks": 2,
+      "units": 147
+    },
+    "kehot-kuntreisim-rashab": {
+      "chunks": 13,
+      "units": 917
+    },
+    "kehot-kuntreisim-rayatz": {
+      "chunks": 5,
+      "units": 518
+    },
+    "kehot-kuntreisim-rebbe": {
+      "chunks": 1,
+      "units": 41
+    },
+    "kehot-kuntreisim-tzemach-tzedek": {
+      "chunks": 6,
+      "units": 577
+    },
     "keter-shem-tov": {
       "chunks": 6,
       "units": 957
+    },
+    "kovetz-28-sivan": {
+      "chunks": 2,
+      "units": 97
     },
     "kuntres-umaayan": {
       "chunks": 2,
