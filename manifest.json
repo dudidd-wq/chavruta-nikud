@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "format": "marks-only-v1",
+  "encoding": "json.gz",
+  "source": "Dicta Nakdan (free), overlaid onto original Chavruta source spelling (0 consonant diffs)",
+  "generated": "2026-12-22T02:05:07+02:00",
+  "total_series": 41,
+  "total_chunks": 1404,
+  "total_units": 109327,
+  "total_gz_bytes": 77683887,
+  "series": {
+    "derech-mitzvotecha": {
+      "chunks": 6,
+      "units": 474
+    },
+    "hayom-yom": {
+      "chunks": 1,
+      "units": 383
+    },
+    "hemshech-ayin-beis": {
+      "chunks": 20,
+      "units": 1577
+    },
+    "igrot-admur-haemtzai": {
+      "chunks": 4,
+      "units": 126
+    },
+    "igrot-admur-hazaken": {
+      "chunks": 7,
+      "units": 233
+    },
+    "igrot-maharash": {
+      "chunks": 2,
+      "units": 103
+    },
+    "igrot-rashab": {
+      "chunks": 19,
+      "units": 1307
+    },
+    "igrot-rayatz": {
+      "chunks": 61,
+      "units": 6747
+    },
+    "igrot-rebbe": {
+      "chunks": 90,
+      "units": 12298
+    },
+    "igrot-tzemach-tzedek": {
+      "chunks": 2,
+      "units": 125
+    },
+    "imrei-bina": {
+      "chunks": 7,
+      "units": 428
+    },
+    "inyanah-shel-toras-hachassidus": {
+      "chunks": 1,
+      "units": 29
+    },
+    "keter-shem-tov": {
+      "chunks": 6,
+      "units": 957
+    },
+    "kuntres-umaayan": {
+      "chunks": 2,
+      "units": 69
+    },
+    "likkutei-sichot": {
+      "chunks": 190,
+      "units": 20581
+    },
+    "likkutei-torah": {
+      "chunks": 19,
+      "units": 1295
+    },
+    "maamarei-admur-haemtzai": {
+      "chunks": 11,
+      "units": 1150
+    },
+    "maamarei-admur-hazaken": {
+      "chunks": 19,
+      "units": 1484
+    },
+    "maamarei-rashab": {
+      "chunks": 124,
+      "units": 9959
+    },
+    "maamarei-tzemach-tzedek": {
+      "chunks": 3,
+      "units": 311
+    },
+    "maamarim-melukatim": {
+      "chunks": 28,
+      "units": 341
+    },
+    "ner-mitzva": {
+      "chunks": 6,
+      "units": 276
+    },
+    "or-hatorah": {
+      "chunks": 25,
+      "units": 2324
+    },
+    "or-torah": {
+      "chunks": 6,
+      "units": 522
+    },
+    "pirush-hamilot": {
+      "chunks": 6,
+      "units": 525
+    },
+    "reshimot": {
+      "chunks": 3,
+      "units": 188
+    },
+    "sefer-hachakira": {
+      "chunks": 5,
+      "units": 362
+    },
+    "sefer-haerchim": {
+      "chunks": 46,
+      "units": 2654
+    },
+    "sefer-hamaamarim-rayatz": {
+      "chunks": 6,
+      "units": 517
+    },
+    "sefer-hasichot-rayatz": {
+      "chunks": 14,
+      "units": 1299
+    },
+    "shaarei-orah": {
+      "chunks": 4,
+      "units": 282
+    },
+    "shaarei-teshuva": {
+      "chunks": 5,
+      "units": 574
+    },
+    "shut-torat-shalom": {
+      "chunks": 3,
+      "units": 88
+    },
+    "tanya": {
+      "chunks": 2,
+      "units": 119
+    },
+    "torah-or": {
+      "chunks": 7,
+      "units": 524
+    },
+    "torat-chaim": {
+      "chunks": 40,
+      "units": 2920
+    },
+    "torat-menachem": {
+      "chunks": 253,
+      "units": 2296
+    },
+    "torat-menachem-5742-5752": {
+      "chunks": 262,
+      "units": 25508
+    },
+    "torat-menachem-sk-5748-5751": {
+      "chunks": 19,
+      "units": 2042
+    },
+    "torat-shmuel": {
+      "chunks": 62,
+      "units": 5704
+    },
+    "yahel-or": {
+      "chunks": 8,
+      "units": 626
+    }
+  }
+}
