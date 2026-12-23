@@ -3,11 +3,11 @@
   "format": "marks-only-v1",
   "encoding": "json.gz",
   "source": "Dicta Nakdan (free), overlaid onto original Chavruta source spelling (0 consonant diffs)",
-  "generated": "2026-12-22T23:14:58+02:00",
-  "total_series": 54,
-  "total_chunks": 1500,
-  "total_units": 115584,
-  "total_gz_bytes": 83355598,
+  "generated": "2026-12-23T09:55:40+02:00",
+  "total_series": 55,
+  "total_chunks": 1535,
+  "total_units": 121522,
+  "total_gz_bytes": 85399897,
   "series": {
     "avodas-halevi": {
       "chunks": 20,
@@ -116,6 +116,10 @@
     "kuntres-umaayan": {
       "chunks": 2,
       "units": 69
+    },
+    "likkut-maanot-kodesh": {
+      "chunks": 35,
+      "units": 5938
     },
     "likkutei-sichot": {
       "chunks": 190,
